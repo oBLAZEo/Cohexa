@@ -1,0 +1,19 @@
+Here’s how to set up and view your coffee website:
+
+1.  **Save the Python Script:** Save the provided Python code as a `.py` file (e.g., `create_project.py`).
+2.  **Run the Python Script:** Open a terminal or command prompt, navigate to where you saved the file, and run the script using `python create_project.py`. This will create the `coffee-website` folder structure and the basic HTML, CSS, and JS files.
+3.  **Add Images:** The HTML and CSS files refer to images in the `images` folder (`logo.png`, `hero-bg.jpg`, `coffee1.jpg`, `coffee2.jpg`, `coffee3.jpg`, `coffee-about.jpg`).
+    *   Find some appropriate images (free stock photo sites like Unsplash, Pexels, or Pixabay are great for this).
+    *   Save these images inside the newly created `coffee-website/images/` folder.
+    *   Make sure the filenames exactly match what is in the `index.html` and `style.css` files (`logo.png`, `hero-bg.jpg`, `coffee1.jpg`, `coffee2.jpg`, `coffee3.jpg`, `coffee-about.jpg`). You will need to replace the placeholder images mentioned.
+    *   *Note:* If you don't have images right away, the layout will still work, but you'll see broken image icons.
+4.  **Open in Browser:** Navigate to your `coffee-website` folder using your file explorer. Double-click the `index.html` file. It should open in your default web browser.
+
+**How to Test:**
+
+*   **View the Website:** Scroll down to see the different sections (Hero, About, Menu, Contact, Footer).
+*   **Check Navigation:** Click on the links in the header to see them scroll to the corresponding sections (due to `scroll-behavior: smooth;` in CSS).
+*   **Test Responsiveness:** Resize your browser window horizontally. See how the layout changes, especially when it gets smaller.
+*   **Test Mobile Menu:** When the screen is narrow (like a phone), the navigation links should disappear, and a menu icon (bars) should appear in the header. Click this icon to toggle the menu open and closed. Clicking a link in the mobile menu should also close it.
+
+This setup provides a solid foundation for a sleek and professional coffee website, ready for you to customize further with your own branding, content, and potentially more complex JavaScript features if needed later.
